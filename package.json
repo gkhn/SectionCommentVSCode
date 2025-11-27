@@ -1,0 +1,74 @@
+{
+    "name": "section-comment",
+    "displayName": "Section Comment",
+    "description": "Generate ASCII art section comments in your code",
+    "version": "1.0.1",
+    "publisher": "gkhn",
+    "icon": "icon.png",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/golgun/SectionCommentVsCode"
+    },
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "sectionComment.insert",
+                "title": "Insert Section Comment"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "sectionComment.insert",
+                "key": "ctrl+shift+c",
+                "mac": "cmd+shift+c",
+                "when": "editorTextFocus"
+            }
+        ],
+        "configuration": {
+            "title": "Section Comment",
+            "properties": {
+                "sectionComment.fillChar": {
+                    "type": "string",
+                    "default": "#",
+                    "description": "Character used to fill the ASCII art"
+                },
+                "sectionComment.letterSpacing": {
+                    "type": "number",
+                    "default": 1,
+                    "minimum": 1,
+                    "description": "Spacing between letters"
+                },
+                "sectionComment.spaceSize": {
+                    "type": "number",
+                    "default": 4,
+                    "minimum": 1,
+                    "description": "Width of space character"
+                },
+                "sectionComment.preferLineComments": {
+                    "type": "boolean",
+                    "default": false,
+                    "description": "Prefer line comments over block comments when available"
+                }
+            }
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./"
+    },
+    "devDependencies": {
+        "@types/node": "^18.0.0",
+        "@types/vscode": "^1.74.0",
+        "typescript": "^5.0.0"
+    }
+}

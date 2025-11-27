@@ -1,0 +1,10 @@
+.vscode/**
+node_modules/**
+src/**
+*.ts
+tsconfig.json
+*.py
+*.sublime-*
+Main.sublime-menu
+Default*.sublime-keymap
+
