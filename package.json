@@ -2,13 +2,13 @@
     "name": "section-comment",
     "displayName": "Section Comment",
     "description": "Generate ASCII art section comments in your code",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "publisher": "gkhn",
     "icon": "icon.png",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/golgun/SectionCommentVsCode"
+        "url": "https://github.com/gkhn/SectionCommentVSCode"
     },
     "engines": {
         "vscode": "^1.74.0"
